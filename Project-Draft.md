@@ -1,0 +1,28 @@
+# Principais Ideias para o **support-artists-project**
+
+*	**Artistas elegíveis**: 
+	⁃	todos os músicos ou artistas independentes coletados como tal é obrigatório ter um IBAN válido 
+
+*	**elegível para doação**:	
+	⁃	todos os pontos acima referidos;
+	⁃	ter pelo menos uma atuação publicada na plataforma
+
+*	**esquema de remunerações**:
+	⁃	todo o valor angariado será distribuído de forma igual por todos os artistas
+	⁃	um artista de renome e nacionalmente estabelecido poderá ,assim, angariar maior quantidade de doação para os músicos e artistas com menor capacidade monetária
+
+*	**tipos de espetáculos**:
+	⁃	serão aceites todo o tipo de espetáculo perfomativo como: música, dança, teatro ,etc.
+	⁃	aulas de formação master classes e afins 
+	•	plataformas de streaming 
+	⁃	todas as mais populares como: youtube, instagram, facebook. periscope e todas as plataformas em que o stream permita ser embebido 
+	⁃	são permitidos uploads de vídeos pré gravados desde que sejam Recentes e  façam referência à plataforma.
+
+*	**esquema de doações**:
+	⁃	a visualização é grátis e não acarreta custos. No entanto as doações serão feitas por espetáculo e nos seguintes moldes (comprando uma bebida enquanto se assiste ao espetáculo):
+	⁃	uma imperial: 0.80 cêntimos
+	⁃	uma caneca: 1,30€
+	⁃	caipirinha: 4€
+	⁃	gin tónico: 6€
+	⁃	merchandise: t-shirt- 10€; sweat-15€
+
