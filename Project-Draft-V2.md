@@ -20,7 +20,7 @@
 	*	serão aceites todo o tipo de espetáculo perfomativo como: música, dança, teatro ,etc.
 	*	aulas de formação master classes e afins;
 
-*	Plataformas de streaming + Upload
+*	**Plataformas de streaming + Upload**
 
 	*	todas as mais populares como: youtube, instagram, Facebook, periscope e todas as outras plataformas em que o stream/video possa ser embebido com facilidade.
 	*	são permitidos vídeos pré gravados desde que sejam comprovadamente novos e  façam referência à plataforma.
@@ -33,3 +33,7 @@
 	*	caipirinha: 4€
 	*	gin tónico: 6€
 	*	merchandise: t-shirt- 10€; sweat-15€
+
+*	**Logica do cálculo das doações**:
+
+	*	O valor das doações é calculado ao dia e distribuído pelo número de Artistas inscritos e que estejam elegíveis à doação.
