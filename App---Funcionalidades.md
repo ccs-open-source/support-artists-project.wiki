@@ -55,5 +55,6 @@
         * Tags / Categoria;
         * Embed de Face, Insta, Youtube, Vimeo, Periscope, etc;
         * Se pretende receber donativos via esta performance ou apenas doar aos outros;
+        * Quanto lhe será doado.
 
    
