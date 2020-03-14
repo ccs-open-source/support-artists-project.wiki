@@ -3,6 +3,7 @@
 *	**Artistas elegíveis**: 
 
 	*	todos os músicos ou artistas independentes coletados. Como tal, é obrigatório ter um NIF + IBAN válido. Todos os músicos ou artistas, não profissionais, poderão registar-se e produzir conteúdos. Todavia, não estarão aptos a receber donativos (mas poderão contribuir para a causa comum). 
+        * Um artista elegível para donativo pode optar por ser apenas um contribuidor. Contribuir apenas para a causa comum.
 
 *	**Ser elegível para doação**:
 	
