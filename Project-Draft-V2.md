@@ -36,4 +36,4 @@
 
 *	**Logica do cálculo das doações**:
 
-	*	O valor das doações é calculado ao dia e distribuído pelo número de Artistas inscritos e que estejam elegíveis à doação.
+	*	O valor das doações é calculado todos os dias às 0h e distribuído pelo número de Artistas inscritos e que estejam elegíveis à doação.
