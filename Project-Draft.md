@@ -2,29 +2,31 @@
 
 *	**Artistas elegíveis**: 
 
-	*	todos os músicos ou artistas independentes coletados como tal é obrigatório ter um IBAN válido 
+	*	todos os músicos ou artistas independentes coletados. Como tal, é obrigatório ter um NIF + IBAN válido. Todos os músicos ou artistas, não profissionais, poderão registar-se e produzir conteúdos. Todavia, não estarão aptos a receber donativos (mas poderão contribuir para a causa comum). 
 
-*	**elegível para doação**:
+*	**Ser elegível para doação**:
 	
 	*	todos os pontos acima referidos;
-	*	ter pelo menos uma atuação publicada na plataforma
+	*	ter pelo menos uma atuação publicada na plataforma;
 
-*	**esquema de remunerações**:
+*	**Esquema de remunerações**:
 
-	*	todo o valor angariado será distribuído de forma igual por todos os artistas
-	*	um artista de renome e nacionalmente estabelecido poderá ,assim, angariar maior quantidade de doação para os músicos e artistas com menor capacidade monetária
+	*	todo o valor angariado será distribuído de forma igual por todos os artistas;
+	*	Exemplo: um artista de renome e nacionalmente estabelecido poderá,assim, angariar uma maior quantidade de fundos para distribuir pelos músicos e artistas com menor capacidade monetária ou menos exposição social;
 
-*	**tipos de espetáculos**:
+*	**Tipo de espetáculos**:
 
 	*	serão aceites todo o tipo de espetáculo perfomativo como: música, dança, teatro ,etc.
-	*	aulas de formação master classes e afins 
-	•	plataformas de streaming 
-	*	todas as mais populares como: youtube, instagram, facebook. periscope e todas as plataformas em que o stream permita ser embebido 
-	*	são permitidos uploads de vídeos pré gravados desde que sejam Recentes e  façam referência à plataforma.
+	*	aulas de formação master classes e afins;
 
-*	**esquema de doações**:
+*	Plataformas de streaming + Upload
 
-	*	a visualização é grátis e não acarreta custos. No entanto as doações serão feitas por espetáculo e nos seguintes moldes (comprando uma bebida enquanto se assiste ao espetáculo):
+	*	todas as mais populares como: youtube, instagram, Facebook, periscope e todas as outras plataformas em que o stream/video possa ser embebido com facilidade.
+	*	são permitidos vídeos pré gravados desde que sejam comprovadamente novos e  façam referência à plataforma.
+
+*	**Esquema de doações**:
+
+	*	a visualização é grátis e não acarreta custos. No entanto, as doações serão feitas por espetáculo e nos seguintes moldes (Ex: comprando uma bebida virtual para saborear enquanto se assiste ao espetáculo):
 	*	uma imperial: 0.80 cêntimos
 	*	uma caneca: 1,30€
 	*	caipirinha: 4€
