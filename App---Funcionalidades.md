@@ -6,16 +6,16 @@
 
     * blocos "à lá" Youtube com alguma info:
 
+        * nome do artista
         * se é live ou não
         * title
         * tags?
-        * quantidade de donativos angariados
-        * nome do artista
-        * nr de views
+        * quantidade de donativos angariados por vídeo/live
+        * nr de clicks
         * postado há quanto tempo
         * visto de artista validado (tipo check azul de twitter e facebook)
 
-    * categorias de conteúdo
+    * videos divididos por categorias de conteúdo
     * grande contador com valor angariado (API patreon?)
     
 ## Detalhe
