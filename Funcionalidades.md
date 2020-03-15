@@ -36,6 +36,14 @@
         * registo de doações:
                 * registar a % que cabe a cada um.
 
+## Página do Artista
+
+    * Nome
+    * Foto
+    * Descritivo
+    * Listagem de Performances
+    * Valor Angariado pelas performances
+
 ## Registo
 
     * Nome real do artista
