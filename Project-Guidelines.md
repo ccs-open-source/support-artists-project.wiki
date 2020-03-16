@@ -1,4 +1,4 @@
-# Principais Ideias para o **support-artists-project**
+# Main Guideline Ideias on **support-artists-project**
 
 *	**Artistas elegíveis**: 
 
