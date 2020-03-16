@@ -18,7 +18,7 @@ We propose to share any revenue earned by any artist between all of the register
 
 We’re even creating an option to allow wealthy and well known artists to share content, earn revenue and donate to all of the other artists (guitar players, solo artists, stand up artists, etc)
 
-* [Project Guidelines](https://github.com/ccs-open-source/support-artists-project/wiki/Projecto-Draft-V2)
+* [Project Guidelines](https://github.com/ccs-open-source/support-artists-project/wiki/Project-Guidelines)
 * [How will it work](https://github.com/ccs-open-source/support-artists-project/wiki/How-will-it-Work)
 
 
