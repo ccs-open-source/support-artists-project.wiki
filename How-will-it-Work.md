@@ -4,65 +4,63 @@
 
 ## Homepage
 
-    * Youtube like blocks with some additional info:
+   * Youtube like blocks with some additional info:
 
-        * nome do artista
-        * se é live ou não
-        * title
-        * tags?
-        * quantidade de donativos angariados por vídeo/live
-        * nr de clicks
-        * postado há quanto tempo
-        * visto de artista validado (tipo check azul de twitter e facebook)
+       * name of the artist
+       * if it´s live or not
+       * title
+       * tags?
+       * the amount of donations raised per video/live
+       * number of clicks
+       * how long ago was it posted 
+       * validated artist check (like the blue check on twitter and facebook)
 
-    * videos divididos por categorias de conteúdo
-    * grande contador com valor angariado (API patreon?)
-    
-## Detalhe
+   * videos separated by content categories 
+   * large counter with the amount raised (API?)
 
-    * Página comum de detalhe "à lá" Youtube com alguma info:
+## Details
 
-        * Zona para doação (attached from Patreon?)
-        * Titulo
-        * Embed Stream/Vídeo
-        * nome do artista
-        * nr de views
-        * postado há quanto tempo
-        * visto de artista validado (tipo check azul de twitter e facebook)
-        * Descritivo
+   * Youtube like Detail page with some extra info:
 
-        * Vídeos relacionados (mesmo tema, etc)
+       * Donations zone (embedded from Patreon?)
+       * Title
+       * Embedded Stream/Video
+       * name of the artist
+       * nr of views
+       * how long ago was it posted 
+       * validated artist check (like the blue check on twitter and facebook)
+       * description
 
-        * registo de doações:
-                * registar a % que cabe a cada um.
+       * related videos (same theme , etc)
 
-## Página do Artista
+       * Donation records:
+               * show the % of donations each artist is eligible to
 
-    * Nome
-    * Foto
-    * Descritivo
-    * Listagem de Performances
-    * Valor Angariado pelas performances
+## Artist Page
 
-## Registo
+   * Name
+   * Photo
+   * Description
+   * List of Performances
+   * Value raised by own performances
 
-    * Nome real do artista
-    * Nome artístico
-    * Email, Links para Redes Sociais
-    * Morada Completa
-    * IBAN
-    * NIF
-    * Comprovativo de Actividade
-    * Se pretende receber donativos ou não;
+## Register
 
-## Área Pessoal
+   * The artist's real name
+   * Artistic name 
+   * Email, Social Media links
+   * Full adress
+   * IBAN
+   * NIF/VAT
+   * Proof of professional activity (IRS)
+   * If they want to receive a donation or not;
 
-    * Carregar Performances (validações all around)
-        * Título;
-        * Descritivo;
-        * Tags / Categoria;
-        * Embed de Face, Insta, Youtube, Vimeo, Periscope, etc;
-        * Se pretende receber donativos via esta performance ou apenas doar aos outros;
-        * Quanto lhe será doado.
+## Personal Area
 
-   
+   * Upload Performances (validations all around)
+       * Title;
+       * Description;
+       * Tags / Category;
+       * Embedded from Facebook, Instagram, Youtube, Vimeo, Periscope, etc;
+       * A check indicating if they want to receive donations from this performance or just donate to others;
+       * Amount of donations raised for this artist.
