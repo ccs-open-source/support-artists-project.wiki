@@ -1,10 +1,10 @@
-# O que terá o site (pub free)
+# What's on the Site (pub free)
 
-[Link para design re-aproveitado de um site que já era nosso](https://www.dropbox.com/sh/mdt7aok98aqwbm1/AADIGeojURTxgfG35cbiERzYa?dl=0)
+[Link to an old design that can be re-used](https://www.dropbox.com/sh/mdt7aok98aqwbm1/AADIGeojURTxgfG35cbiERzYa?dl=0)
 
 ## Homepage
 
-    * blocos "à lá" Youtube com alguma info:
+    * Youtube like blocks with some additional info:
 
         * nome do artista
         * se é live ou não
