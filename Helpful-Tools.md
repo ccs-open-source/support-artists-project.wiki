@@ -26,7 +26,7 @@ https://github.com/lmeninato/GoFundMe
     * Get the live video URL: https://www.facebook.com/hamilton.de.holanda/videos/513136406245312/
     * Fetch info from the page source:
 
-    ```
+```
 <meta property="og:type" content="video.other" />
 <meta property="og:video:type" content="video/mp4" />
 <meta property="og:video:width" content="360" />
@@ -51,7 +51,7 @@ https://github.com/lmeninato/GoFundMe
 ## Facebook offline Video
     
     * video URL `https://www.facebook.com/sandrooliveira82/videos/10216885843400894/``
-    * ```
+```
 <meta name="medium" content="video" />
 <meta property="og:type" content="video.other" />
 <meta property="og:video:type" content="video/mp4" />
