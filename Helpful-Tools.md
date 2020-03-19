@@ -27,7 +27,6 @@ https://github.com/lmeninato/GoFundMe
     * Fetch info from the page source:
 
     ```
- title id="pageTitle">Festival Eu fico em casa - Ziriguidum - Hamilton de Holanda</title><meta name="medium" content="video" />
 <meta property="og:type" content="video.other" />
 <meta property="og:video:type" content="video/mp4" />
 <meta property="og:video:width" content="360" />
